@@ -56,5 +56,5 @@ Goal: understand the field end-to-end by end of May 2026, then keep expanding.
 > How do you make these robots actually move safely and intelligently?
 
 - [ ] **"Autonomous Guidewire Navigation for Robot-assisted Endovascular Interventions"** — knowledge-driven visual guidance. [arXiv:2403.05748](https://arxiv.org/abs/2403.05748)
-- [ ] **Reinforcement learning for catheter navigation** — search: "deep reinforcement learning endovascular catheter navigation" — Behr et al. (2019) is a cited entry point.
-- [ ] **Lin et al. (2022)** — "A Gener
+- [ ] **Reinforcement learning for catheter navigation** — search: "deep reinforcement learning endovascular catheter navigation" — Behr et al. (2019) is a cited entry point. https://www.researchgate.net/publication/335944376_Deep_Reinforcement_Learning_for_the_Navigation_of_Neurovascular_Catheters
+
